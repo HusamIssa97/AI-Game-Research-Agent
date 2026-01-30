@@ -1,0 +1,14 @@
+# UdaPlay - Market Research Agent
+# Install: pip install -r requirements.txt
+
+chromadb>=1.0.4
+openai>=1.73.0
+pydantic>=2.11.3
+python-dotenv>=1.1.0
+tavily-python>=0.5.4
+
+# Optional: for running Jupyter notebooks
+jupyter>=1.0.0
+
+# Lib dependency (loaders.py - PDFLoader)
+pdfplumber>=0.10.0
